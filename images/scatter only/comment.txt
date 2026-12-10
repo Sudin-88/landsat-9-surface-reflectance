@@ -1,0 +1,10 @@
+coorelleation ko value ni yeta rakhna parla....ani pachi strong liner reltions vanera rakhne....ani btw k re tyo scattering etc ko kura ni lekha???
+
+
+Quick professional fix, low effort:
+
+Title → "Band 7 (SWIR2) — Scatter Plot" or similar per band
+Set xlim/ylim to data range + small margin (e.g., -0.05 to 1.1) instead of a fixed -0.2 to 1.4 for every band — or, if you want identical axes across all 7 for comparability (which is actually the more “professional” choice for a multi-panel figure), keep them fixed but say so in the caption
+Consider dropping the quadrant boxes entirely for the panel-grid version and moving those counts into a small results table instead — they work as a standalone diagnostic plot, but in a 7-panel comparison grid they’ll visually overwhelm the layout
+
+That last point matters most once you build the 2×4 grid we discussed: with quadrant boxes on all 7 subplots, the grid will look busy/cluttered rather than clean. I’d keep boxes on the single standalone Band 1 plot (where you’re explaining the methodology) and strip them for the summary grid, replacing with a compact stats line per panel instead (n, R², RMSE).
