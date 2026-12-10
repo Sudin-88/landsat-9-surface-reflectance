@@ -1,5 +1,5 @@
 ## Landsat 9 Surface Reflectance Retrieval
-[Summary of the project](#summary-of-the-project)<br>[Results and Discussion](#results-and-discussion)<br>[Spatial Patterns in Band 2](#spatial-patterns-in-band-2) <br>[Project conception and scope changes](#project-conception-and-scope-changes)<br>[Differences in SR retrieval by LaSRC and my implementation](#differences-in-sr-retrieval-by-lasrc-and-my-implementation) <br>[Project details: Rationale behind choices and some thoughts](#project-details-rationale-behind-choices-and-some-thoughts) <br>[Limitations](#limitations)<br>[References](#references) <br><br>Relevant files: <br>[Theoretical derivation of atmospheric correction coefficients xa,xb,xc consistent with 6S](https://sudin-88.github.io/Notebooks/notes/atmospheric-correction-derivation-note.html)<br>[Visual inspection of water and snow mask](https://github.com/Sudin-88/Notebooks/blob/main/landsat-data-exploration/notes/visual-inspection-of-masks.md)<br>[project-files folder](https://github.com/Sudin-88/Landsat-9-L1-to-L2/tree/main/project-files) ( Scripts, Jupyter Notebooks and LUT files in NetCDF format )
+[Summary of the project](#summary-of-the-project)<br>[Results and Discussion](#results-and-discussion)<br>[Spatial Patterns in Band 2](#spatial-patterns-in-band-2) <br>[Project conception and scope changes](#project-conception-and-scope-changes)<br>[Differences in SR retrieval by LaSRC and my implementation](#differences-in-sr-retrieval-by-lasrc-and-my-implementation) <br>[Project details: Rationale behind choices and some thoughts](#project-details-rationale-behind-choices-and-some-thoughts) <br>[Limitations](#limitations)<br>[References](#references) <br><br>Relevant files: <br>[Theoretical derivation of atmospheric correction coefficients xa,xb,xc consistent with 6S](https://sudin-88.github.io/Notebooks/notes/atmospheric-correction-derivation-note.html)<br>[Visual inspection of water and snow mask](https://github.com/Sudin-88/Notebooks/blob/main/landsat-data-exploration/notes/visual-inspection-of-masks.md)<br>[project-files folder](https://github.com/Sudin-88/landsat-9-surface-reflectance/tree/main/project-files) ( Scripts, Jupyter Notebooks and LUT files in NetCDF format )
 
 
 
@@ -74,8 +74,7 @@ Main scope changes are:<br>1.AOT retrieval is not attempted since it required fu
 |View zenith angle |	Hard-coded to “0”	| Hard-coded to “0” |
 |Undesirable zenith angle correction |	SR not processed when solar zenith angle > 75 degrees |	SR not processed when solar zenith angle > 76 degrees |
 
-*Table adopted from Landsat 8-9 Collection 2 (C2) Level 2 Science Product (L2SP) Guide (LSDS-1619 Version 6.0)*
-*Note: The QA band information in this table in the reference document is inconsistent with the subsequent QA documentation and is incorrect*
+*Table adopted from Landsat 8-9 Collection 2 (C2) Level 2 Science Product (L2SP) Guide (LSDS-1619 Version 6.0)*<br>*Note: The QA band information in this table in the reference document is inconsistent with the subsequent QA documentation and is incorrect*
 
 ---
 
@@ -111,20 +110,18 @@ Gross, G., Helder, D., Begeman, C., Leigh, L., Kaewmanee, M., & Shah, R. (2022).
 
 U.S. Geological Survey. (2022). Landsat 9 data users handbook (LSDS-2082, Version 1.0). U.S. Geological Survey. https://www.usgs.gov/media/files/landsat-9-data-users-handbook
 
-U.S. Geological Survey. (2023, October). Landsat atmospheric auxiliary data: Data format control book (DFCB) (Version 6.0, LSDS-1329). 
-https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/LSDS-1329_Landsat-Atmospheric-Auxiliary_DFCB_v6.pdf
+U.S. Geological Survey. (2023, October). Landsat atmospheric auxiliary data: Data format control book (DFCB) (Version 6.0, LSDS-1329). https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/files/LSDS-1329_Landsat-Atmospheric-Auxiliary_DFCB_v6.pdf
 
 U.S. Geological Survey. (2024).Landsat 8-9 Collection 2 (C2) Level 2 Science Product (L2SP) Guide (Version 6.0; LSDS-1619). https://www.usgs.gov/media/files/landsat-8-9-collection-2-level-2-science-product-guide
 
-Vermote, E., Justice, C., Claverie, M., & Franch, B. (2016). Preliminary analysis of the performance of the Landsat 8/OLI land surface reflectance product. Remote Sensing of Environment, 185, 46–56.
-https://doi.org/10.1016/j.rse.2016.04.008
+Vermote, E., Justice, C., Claverie, M., & Franch, B. (2016). Preliminary analysis of the performance of the Landsat 8/OLI land surface reflectance product. Remote Sensing of Environment, 185, 46–56. https://doi.org/10.1016/j.rse.2016.04.008
 
 Vermote, E., Roger, J. C., Tanré, D., Deuzé, J. L., Herman, M., Morcrette, J. J., & Kotchenova, S. Y. (2006). Second simulation of a satellite signal in the solar spectrum—Vector (6SV): 6S user guide, version 3. https://salsa.umd.edu/files/6S/6S_Manual_Part_1.pdf
 
 ---
 
 ### Relevant files:
-[Theoretical derivation of atmospheric correction coefficients xa,xb,xc consistent with 6S](https://sudin-88.github.io/Notebooks/notes/atmospheric-correction-derivation-note.html)<br>[Visual inspection of water and snow mask](https://github.com/Sudin-88/Notebooks/blob/main/landsat-data-exploration/notes/visual-inspection-of-masks.md)<br>[project-files folder](https://github.com/Sudin-88/Landsat-9-L1-to-L2/tree/main/project-files) ( Scripts, Jupyter Notebooks and LUT files in NetCDF format )
+[Theoretical derivation of atmospheric correction coefficients xa,xb,xc consistent with 6S](https://sudin-88.github.io/Notebooks/notes/atmospheric-correction-derivation-note.html)<br>[Visual inspection of water and snow mask](https://github.com/Sudin-88/Notebooks/blob/main/landsat-data-exploration/notes/visual-inspection-of-masks.md)<br>[project-files folder](https://github.com/Sudin-88/landsat-9-surface-reflectance/tree/main/project-files) ( Scripts, Jupyter Notebooks and LUT files in NetCDF format )
 
 
 
